@@ -1,17 +1,41 @@
-# Setup Node, React, Dockers
+**NOTE:** These were the steps taken to setup a development environment on Debian 12 Operating System, hence it might be different for MacOS or Windows, and modifications might be needed...
 
-`TODO`
+# Prerequisites
 
-# Setup Databases (PostgreSQL, MongoDB, Flyaway)
+1. **Install [Docker](https://www.docker.com/).**
 
-## PostgreSQL
+Docker is used to create a container _(virtual machine)_ to test the application.<br>This ensures that the application's functionality remains the same, even on different Computers or Operating Systems.
 
-1. Install [PostgreSQL](https://www.postgresql.org/).
+> `Docker version 24.0.5`, but any newer version should work as well.
 
-> The version used in this project is `psql (PostgreSQL) 15.4`, but it should work with any newer version.
+2. **Install [NodeJS](https://nodejs.org/en). _(It is recommended to install the LTS version.)_**
 
-2. Setup a user account with the username `melon_lover`
+React will come with Node by default.
 
-> ChatGPT, or read some guide online for how to create your user...
+3. **Install [PostgreSQL](https://www.postgresql.org/).**
 
+> `v18.16.1`, but any newer version should work as well.
+
+# Run Application
+
+1. **First create a Docker network: `docker network create melon-network`.**
+
+> You don't need to do this again if the network already exists.
+
+2. **Run the react application, open a terminal in the project's directory: `./melon-client/update-docker-client.sh`/**
+
+If you are on Windows, it does not support shell script by default. You can consider using `Git Bash`.
+
+> Alternatively, you can convert that shell script to a bash script instead, you may upload that file via a pull request too.
+
+3. **Run the Node Server, in the same terminal: `./melon-server/update-docker-server.sh`.**
+
+Again, Windows does not support shell script by default.
+
+4. **Done! You can visit your website at [http://localhost:3000/](http://localhost:3000/).**
+
+> Run either of the shell script again to have code changes reflect on your web application.
+# Setup Databases
+
+**TODO**
  

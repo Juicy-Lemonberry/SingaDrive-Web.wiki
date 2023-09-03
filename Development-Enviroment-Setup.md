@@ -34,7 +34,8 @@ Again, Windows does not support shell script by default.
 
 4. **Done! You can visit your website at [http://localhost:3000/](http://localhost:3000/).**
 
-> Run either of the shell script again to have code changes reflect on your web application.
+> Run either of the shell script again to have code changes reflect on your web application.<br>Though something will be done about that, see [#6](https://github.com/Juicy-Lemonberry/Melon-Brain/issues/6)
+
 # Setup Databases
 
 **TODO**

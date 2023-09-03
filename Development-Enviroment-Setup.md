@@ -22,7 +22,7 @@ React will come with Node by default.
 
 > You don't need to do this again if the network already exists.
 
-2. **Run the react application, open a terminal in the project's directory: `./melon-client/update-docker-client.sh`/**
+2. **Run the react application, open a terminal in the project's directory: `./melon-client/update-docker-client.sh`.**
 
 If you are on Windows, it does not support shell script by default. You can consider using `Git Bash`.
 

@@ -12,9 +12,9 @@ Docker is used to create a container _(virtual machine)_ to test the application
 
 React will come with Node by default.
 
-3. **Install [PostgreSQL](https://www.postgresql.org/).**
-
 > `v18.16.1`, but any newer version should work as well.
+
+3. **Install [PostgreSQL](https://www.postgresql.org/).**
 
 # Run Application
 

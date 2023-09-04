@@ -16,27 +16,22 @@ React will come with Node by default.
 
 3. **Install [PostgreSQL](https://www.postgresql.org/).**
 
+## Setting Environment Variables
+
+1. Set the environment variable `MELON_POSTGRES_USERNAME`, this will be the username for postgreSQL connections.
+
+2. Set the environment variable `MELON_POSTGRES_PASSWORD`, this will be the password for the above user.
+
+> Instead of globally storing your environment variable, you may create a `.env` file in the project directory instead, with the following contents:
+```
+MELON_POSTGRES_USERNAME=your_username
+MELON_POSTGRES_PASSWORD=your_password
+```
+
 # Run Application
 
-1. **First create a Docker network: `docker network create melon-network`.**
+Simply run `docker compose up --build` at the root folder.
 
-> You don't need to do this again if the network already exists.
-
-2. **Run the react application, open a terminal in the project's directory: `./melon-client/update-docker-client.sh`.**
-
-If you are on Windows, it does not support shell script by default. You can consider using `Git Bash`.
-
-> Alternatively, you can convert that shell script to a bash script instead, you may upload that file via a pull request too.
-
-3. **Run the Node Server, in the same terminal: `./melon-server/update-docker-server.sh`.**
-
-Again, Windows does not support shell script by default.
-
-4. **Done! You can visit your website at [http://localhost:3000/](http://localhost:3000/).**
-
-> Run either of the shell script again to have code changes reflect on your web application.<br>Though something will be done about that, see [#6](https://github.com/Juicy-Lemonberry/Melon-Brain/issues/6)
-
-# Setup Databases
-
-**TODO**
+> Or if you are using the `.env` file method to load environment variables, do:<br>
+> `docker compose --env-file .env up --build`
  

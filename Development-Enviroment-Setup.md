@@ -14,8 +14,6 @@ React will come with Node by default.
 
 > `v18.16.1`, but any newer version should work as well.
 
-3. **Install [PostgreSQL](https://www.postgresql.org/).**
-
 ## Setting Environment Variables
 
 Set some environment variable for database connections:

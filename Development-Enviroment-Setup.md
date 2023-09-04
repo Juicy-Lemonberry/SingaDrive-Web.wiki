@@ -18,14 +18,21 @@ React will come with Node by default.
 
 ## Setting Environment Variables
 
-1. Set the environment variable `MELON_POSTGRES_USERNAME`, this will be the username for postgreSQL connections.
+Set some environment variable for database connections:
 
-2. Set the environment variable `MELON_POSTGRES_PASSWORD`, this will be the password for the above user.
+
+1. `MELON_POSTGRES_USERNAME`, this will be the username for postgreSQL connections.
+2. `MELON_POSTGRES_PASSWORD`, this will be the password for the above user.
+3. `MELON_MONGO_USERNAME`, username for mongodb.
+4. `MELON_MONGO_PASSWORD`, password for mongodb.
 
 > Instead of globally storing your environment variable, you may create a `.env` file in the project directory instead, with the following contents:
 ```
 MELON_POSTGRES_USERNAME=your_username
 MELON_POSTGRES_PASSWORD=your_password
+
+MELON_MONGO_USERNAME=MONGO_ROOT_USERNAME
+MELON_MONGO_PASSWORD=MONGO_ROOT_PASSWORD
 ```
 
 # Run Application

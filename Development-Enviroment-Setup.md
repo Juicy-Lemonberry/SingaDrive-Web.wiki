@@ -31,8 +31,8 @@ Set some environment variable for database connections:
 MELON_POSTGRES_USERNAME=your_username
 MELON_POSTGRES_PASSWORD=your_password
 
-MELON_MONGO_USERNAME=MONGO_ROOT_USERNAME
-MELON_MONGO_PASSWORD=MONGO_ROOT_PASSWORD
+MELON_MONGO_USERNAME=your_username
+MELON_MONGO_PASSWORD=your_password
 ```
 
 # Run Application

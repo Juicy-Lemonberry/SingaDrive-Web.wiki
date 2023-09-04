@@ -58,3 +58,22 @@ The following ports are taken respectively:
 
 Ensure that none of these ports are in use by your computer _(localhost)_.
  
+# Using PgAdmin
+
+PgAdmin can be used to inspect the PostgreSQL database,
+
+1. Ensure that the project is running.
+2. Go to [http://localhost:8080/](http://localhost:8080/).
+3. Login with the email and password set from `PGADMIN_EMAIL` and `PGADMIN_PASSWORD`. _(The environment variables)_
+
+> Now you are logged in to PgAdmin4, we will need to connect to the PostgreSQL server:
+
+4. On the top bar, click `Object` -> `Register` -> `Server`, then a new menu should pop-up.
+5. `Name` can be anything that helps you identify the server.
+6. Navigate to `Connection` tab,
+7. `Host Name/Address` is the name of your Docker Container.
+
+> By default it should be `melon-brain-postgres-1`.<br>But if you get an error related to _'server not found'_, it might be different.
+
+8. `Username` and `Password` is the `MELON_POSTGRES_USERNAME` and `MELON_POSTGRES_PASSWORD` set in your environment variable respectively.
+9. Done, the server should be displayed in your PgAdmin4, and you can browse through the database. _(The database name is `melon_brain_db`)_

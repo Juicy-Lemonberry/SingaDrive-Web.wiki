@@ -18,15 +18,7 @@ React will come with Node by default.
 
 Set some environment variable for database connections:
 
-
-1. `MELON_POSTGRES_USERNAME`, this will be the username for postgreSQL connections.
-2. `MELON_POSTGRES_PASSWORD`, this will be the password for the above user.
-3. `MELON_MONGO_USERNAME`, username for mongodb.
-4. `MELON_MONGO_PASSWORD`, password for mongodb.
-5. `PGADMIN_EMAIL`, email for connection to pgadmin.
-6. `PGADMIN_PASSWORD`, password for pgadmin.
-
-> Instead of globally storing your environment variable, you may create a `.env` file in the project directory instead, with the following contents:
+Create a `.env` file in the project directory, with the following contents:
 ```
 MELON_POSTGRES_USERNAME=your_username
 MELON_POSTGRES_PASSWORD=your_password
@@ -38,12 +30,13 @@ PGADMIN_EMAIL=something@outlook.com
 PGADMIN_PASSWORD=your_password
 ```
 
+> Then first 2 variables is for PostgreSQL connections.<br>The middle is for mongodb.<br>The final pair is for PgAdmin4 _(Used to view your PostgreSQL database)_.
+
 # Run Application
 
-Simply run `docker compose up --build` at the root folder.
+Simply run `docker compose --env-file .env up --build` at the root folder.
 
-> Or if you are using the `.env` file method to load environment variables, do:<br>
-> `docker compose --env-file .env up --build`
+> Visit `http://localhost:3000/` for the web application.
 
 ## Potential Issues
 

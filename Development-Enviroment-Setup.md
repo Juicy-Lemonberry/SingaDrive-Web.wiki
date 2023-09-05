@@ -36,7 +36,7 @@ PGADMIN_PASSWORD=your_password
 
 Simply run `docker compose --env-file .env up --build` at the root folder.
 
-> Visit `http://localhost:3000/` for the web application.
+> Visit http://localhost:3000/ for the web application.
 
 ## Potential Issues
 

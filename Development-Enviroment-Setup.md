@@ -32,6 +32,20 @@ PGADMIN_PASSWORD=your_password
 
 > Then first 2 variables is for PostgreSQL connections.<br>The middle is for mongodb.<br>The final pair is for PgAdmin4 _(Used to view your PostgreSQL database)_.
 
+## Install Dependencies
+
+Open a terminal in the root directory:
+
+```
+cd melon-client
+npm install
+
+cd ..
+
+cd melon-server
+npm install
+```
+
 # Run Application
 
 Simply run `docker compose --env-file .env up --build` at the root folder.

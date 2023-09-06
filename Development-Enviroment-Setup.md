@@ -54,9 +54,9 @@ Simply run `docker compose --env-file .env up --build` at the root folder.
 
 ### For Windows Users
 
-Due to issues with NextJS Hot Module Reload not working with docker, there is an alternative compose file `docker-compose-windows.yml`.<br>This will run all the containers except for Client-side, hence you would need to run it manually.
+Due to [issues with NextJS Hot Module Reload](https://stackoverflow.com/questions/72843649/next-js-hot-reload-doesnt-work-inside-docker-project-with-wsl2-windows) not working with Docker, there is an alternative compose file `docker-compose-windows.yml`.<br>This will run all the containers except for Client-side, hence you would need to run it manually.
 
-Step-by-step to run Application (with hot module reload) on windows:
+Step-by-step to run Application _(with hot module reload)_ on windows:
 1. Open a terminal at the root folder.
 2. `docker-compose -f docker-compose-windows.yml --env-file .env up --build`
 3. Open a new terminal at the root folder.

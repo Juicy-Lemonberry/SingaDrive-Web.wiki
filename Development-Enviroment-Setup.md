@@ -23,9 +23,6 @@ Create a `.env` file in the project directory, with the following contents:
 MELON_POSTGRES_USERNAME=your_username
 MELON_POSTGRES_PASSWORD=your_password
 
-MELON_MONGO_USERNAME=your_username
-MELON_MONGO_PASSWORD=your_password
-
 PGADMIN_EMAIL=something@outlook.com
 PGADMIN_PASSWORD=your_password
 ```

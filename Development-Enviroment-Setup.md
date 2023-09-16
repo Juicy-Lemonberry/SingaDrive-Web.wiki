@@ -20,26 +20,22 @@ Set some environment variable for database connections:
 
 Create a `.env` file in the project directory, with the following contents:
 ```
-MELON_POSTGRES_USERNAME=your_username
-MELON_POSTGRES_PASSWORD=your_password
-
-PGADMIN_EMAIL=something@outlook.com
-PGADMIN_PASSWORD=your_password
+SINGADRIVE_POSTGRES_USERNAME=SampleMan
+SINGADRIVE_POSTGRES_PASSWORD=SamplePass
 ```
 
-> Then first 2 variables is for PostgreSQL connections.<br>The middle is for mongodb.<br>The final pair is for PgAdmin4 _(Used to view your PostgreSQL database)_.
-
+> Then 2 variables is for PostgreSQL connections.
 ## Install Dependencies
 
 Open a terminal in the root directory:
 
 ```
-cd melon-client
+cd singadrive-web-client
 npm install
 
 cd ..
 
-cd melon-server
+cd singadrive-web-server
 npm install
 ```
 
@@ -66,29 +62,10 @@ Step-by-step to run Application _(with hot module reload)_ on windows:
 
 The following ports are taken respectively:
 * 3000 by React Client
-* 5000 by Node Client
-* 5432 by PostgreSQL
-* 27017 by MongoDB
-* 8080 by PgAdmin4
+* 5000 by Node Server
 
 Ensure that none of these ports are in use by your computer _(localhost)_.
- 
-# Using PgAdmin
 
-PgAdmin can be used to inspect the PostgreSQL database,
+## Database
 
-1. Ensure that the project is running.
-2. Go to [http://localhost:8080/](http://localhost:8080/).
-3. Login with the email and password set from `PGADMIN_EMAIL` and `PGADMIN_PASSWORD`. _(The environment variables)_
-
-> Now you are logged in to PgAdmin4, we will need to connect to the PostgreSQL server:
-
-4. On the top bar, click `Object` -> `Register` -> `Server`, then a new menu should pop-up.
-5. `Name` can be anything that helps you identify the server.
-6. Navigate to `Connection` tab,
-7. `Host Name/Address` is the name of your Docker Container.
-
-> By default it should be `melon-brain-postgres-1`.<br>But if you get an error related to _'server not found'_, it might be different.
-
-8. `Username` and `Password` is the `MELON_POSTGRES_USERNAME` and `MELON_POSTGRES_PASSWORD` set in your environment variable respectively.
-9. Done, the server should be displayed in your PgAdmin4, and you can browse through the database. _(The database name is `melon_brain_db`)_
+See [SingaDrive Database](https://github.com/Juicy-Lemonberry/SingaDrive-Database) repo to see how to setup the database.

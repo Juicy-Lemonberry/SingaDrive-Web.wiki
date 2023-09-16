@@ -24,7 +24,7 @@ SINGADRIVE_POSTGRES_USERNAME=SampleMan
 SINGADRIVE_POSTGRES_PASSWORD=SamplePass
 ```
 
-> Then 2 variables is for PostgreSQL connections.
+> Then 2 variables is for PostgreSQL connections.<br>See [Database Repo Wiki](https://github.com/Juicy-Lemonberry/SingaDrive-Database/wiki/Development-Enviroment-Setup) for setting up the database servers.
 ## Install Dependencies
 
 Open a terminal in the root directory:
